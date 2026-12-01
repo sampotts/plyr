@@ -16,8 +16,8 @@
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
     "@vercel/speed-insights": "^2.0.0",
-    "@videojs/mux-video": "^10.1.0",
-    "@videojs/react": "^10.1.0",
+    "@videojs/mux-video": "^10.7.1",
+    "@videojs/react": "^10.7.1",
     "class-variance-authority": "^0.7.1",
     "preact": "^11.0.1",
     "preact-render-to-string": "^6.8.1"

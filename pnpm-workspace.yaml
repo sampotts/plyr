@@ -11,7 +11,10 @@ allowBuilds:
   esbuild: true
 
 # Vite+ uses its own version for the Vite-compatible package.
+# Video.js is our own project, so the site can pick up new releases straight away.
 minimumReleaseAgeExclude:
+  - '@videojs/*'
+  - video.js
   - autoprefixer@10.6.1
 
 peerDependencyRules:
