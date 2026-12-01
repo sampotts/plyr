@@ -19,7 +19,7 @@ minimumReleaseAgeExclude:
 
 peerDependencyRules:
   allowedVersions:
-    vite: '0.3.2 || 1.3.0'
+    vite: '0.3.2 || 1.5.1'
 
 # Newer cssnano plugins rewrite selector lists with `:is()`, which would change dist/plyr.css from the published builds.
 overrides:
