@@ -48,8 +48,6 @@
   /* Follow the operating system: Tailwind's `dark:` variant is driven by prefers-color-scheme. */
   :root {
     color-scheme: light dark;
-    overscroll-behavior-y: none;
-    scroll-snap-type: y mandatory;
   }
 
   /* Inter Display: Google Fonts serves Inter as a variable font with an optical size axis, and the 32 end of
@@ -66,18 +64,6 @@
   :where(a, button):not(:where(.video-skin *)):focus-visible {
     outline: 2px solid var(--color-focus);
     outline-offset: 4px;
-  }
-}
-
-@media (any-pointer: coarse) {
-  :root {
-    overscroll-behavior-y: auto;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  :root {
-    scroll-snap-type: none;
   }
 }
 
